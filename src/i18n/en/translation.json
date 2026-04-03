@@ -1,11 +1,12 @@
 {
   "basic_info": {
     "name": "Raghav Khandelwal",
+    "hero_summary": "Frontend Engineer with 3+ years of experience building performant, scalable web applications using React, Next.js, TypeScript, and PWA patterns for research, education, and public-impact platforms.",
     "titles": [
-      "MERN Stack Developer",
-      "Software Engineer",
-      "React JS Developer",
-      "Front End Developer"
+      "Frontend Engineer",
+      "React.js Developer",
+      "Next.js & PWA Builder",
+      "TypeScript UI Specialist"
     ],
     "socials": [
       {
@@ -17,25 +18,117 @@
         "url": "https://github.com/raghavkhandelwal11"
       },
       {
-        "icon": "mdi:twitter",
-        "url": ""
+        "icon": "mdi:email-outline",
+        "url": "mailto:raghavkhandelwal151@gmail.com"
       }
-    ]
+    ],
+    "contact_items": [
+      {
+        "label": "Based in",
+        "value": "Bikaner, Rajasthan",
+        "icon": "mdi:map-marker-outline",
+        "url": ""
+      },
+      {
+        "label": "Current Role",
+        "value": "Virtual Labs, IIT Bombay",
+        "icon": "mdi:briefcase-outline",
+        "url": ""
+      },
+      {
+        "label": "Email",
+        "value": "raghavkhandelwal151@gmail.com",
+        "icon": "mdi:email-fast-outline",
+        "url": "mailto:raghavkhandelwal151@gmail.com"
+      }
+    ],
+    "quick_facts": [
+      {
+        "label": "Experience",
+        "value": "3+ Years"
+      },
+      {
+        "label": "Interactive Labs",
+        "value": "18+ Built"
+      },
+      {
+        "label": "Annual Reach",
+        "value": "8.2M+ Users"
+      }
+    ],
+    "cta": {
+      "primary_label": "Connect on LinkedIn",
+      "primary_url": "https://www.linkedin.com/in/raghav-k-75920b255/",
+      "secondary_label": "View GitHub",
+      "secondary_url": "https://github.com/raghavkhandelwal11",
+      "resume_label": "Download Resume",
+      "resume_url": "/Raghav_Khandelwal_Resume.pdf"
+    }
   },
   "about_me": {
     "title": "About me",
     "greeting": "Hi",
-    "content": " 👋 I'm Raghav Khandelwal. Front-End Developer with 3 years of hands-on experience in building scalable, high-performance web applications using React.js, TypeScript, and Next.js. Skilled in UI/UX design principles, API integration, and Agile development. Adept at delivering responsive, optimized interfaces and collaborating on impactful software solutions. Actively exploring AI and ML integration in front-end development. Thank you for visiting my page ❤️.",
+    "content": "I build clean, reliable frontend systems for products that need strong usability, solid architecture, and measurable performance. My recent work has focused on React and TypeScript applications that support large-scale outreach, educational simulations, healthcare workflows, and offline-first experiences. I care about reusable UI, maintainable code, and interfaces that feel fast and intuitive in real-world use.",
     "image": "myProfile.jpg",
-    "tech_stacks": ["devicon:react", "devicon:javascript", "devicon:tailwindcss"]
+    "tech_stacks": [
+      "devicon:react",
+      "teenyicons:typescript-solid",
+      "devicon:tailwindcss"
+    ],
+    "education": {
+      "degree": "B.Tech. in Electronics and Communication Engineering",
+      "school": "Vellore Institute of Technology, Bhopal",
+      "score": "GPA: 8.59 / 10"
+    },
+    "focus_areas": [
+      "Frontend architecture",
+      "Performance optimization",
+      "PWA and offline-first UX",
+      "Authentication and workflow systems"
+    ],
+    "highlights": [
+      "Delivered production systems used by IIT Bombay and CSIR initiatives.",
+      "Built JWT-authenticated platforms, reusable forms, dashboards, and validation-heavy workflows.",
+      "Shipped installable web experiences with offline support and client-side caching.",
+      "Comfortable collaborating in Agile environments with CI/CD and cross-functional feedback loops."
+    ]
+  },
+  "professional_highlights": {
+    "title": "Professional Snapshot",
+    "cards": [
+      {
+        "title": "Production Frontend Delivery",
+        "metric": "React, Next.js, TypeScript",
+        "description": "Building stable interfaces for high-usage platforms where clarity, performance, and maintainability matter.",
+        "icon": "mdi:monitor-dashboard"
+      },
+      {
+        "title": "Workflow-Focused Products",
+        "metric": "Auth, validation, forms",
+        "description": "Experience with role-based access, approval flows, data capture, and public-facing application journeys.",
+        "icon": "mdi:source-merge"
+      },
+      {
+        "title": "Resilient User Experience",
+        "metric": "PWA and offline-first",
+        "description": "Designing interfaces that stay useful in low-connectivity environments through caching and installable flows.",
+        "icon": "mdi:wifi-strength-alert-outline"
+      }
+    ]
   },
   "projects": {
-    "title": "Recent Projects",
+    "title": "My Recent Projects",
     "projects": [
       {
         "title": "IITB Central Outreach Portal",
         "startDate": "2023",
-        "description": "Developed and optimized the outreach management platform for IIT Bombay, used by 8 L+ users annually. Tech Stack: TypeScript, ES6, REST APIs, Bootstrap, HTML5, CSS3",
+        "description": "Contributed to a nationwide outreach management platform for IIT Bombay, improving usability, form reuse, and overall performance for a high-traffic public system.",
+        "impact": "Serves 8.2M+ annual users.",
+        "highlights": [
+          "Built reusable forms and interaction flows for outreach operations.",
+          "Improved page load performance by roughly 40 percent.",
+          "Worked with TypeScript, REST APIs, Bootstrap, HTML5, and CSS3."
+        ],
         "images": [
           "images/portfolio/cop/p1.jpg",
           "images/portfolio/cop/p2.jpg",
@@ -52,19 +145,25 @@
             "name": "TypeScript"
           },
           {
-            "class": "devicon:docker",
-            "name": "Docker"
+            "class": "mdi:api",
+            "name": "REST APIs"
           }
         ]
       },
       {
         "title": "K-SWAP",
         "startDate": "2024",
-        "description": "Designed and implemented a kidney exchange matching system for hospitals in Mumbai, based on IIT Bombay’s K-SWAP algorithm. Tech Stack: TypeScript, Tailwind CSS, HTML5, Figma, CI/CD pipeline",
+        "description": "Developed a kidney exchange matching platform for hospital workflows, translating research-backed logic into a clear, secure, and usable frontend experience.",
+        "impact": "Supports cross-pair kidney matching workflows.",
+        "highlights": [
+          "Built the interface with React, Redux Toolkit, TypeScript, and Tailwind CSS.",
+          "Implemented JWT-authenticated donor-recipient registration and verification flows.",
+          "Integrated research-based matching logic for optimal pair selection."
+        ],
         "images": [
           "images/portfolio/kswap/p1.jpg",
           "images/portfolio/kswap/p2.jpg",
-          "images/portfolio/kswap/p2.jpg"
+          "images/portfolio/kswap/p3.jpg"
         ],
         "url": "https://kswap.vlabsdev.in/index.html",
         "technologies": [
@@ -73,33 +172,43 @@
             "name": "React"
           },
           {
-            "class": "teenyicons:javascript-outline",
-            "name": "JavaScript"
+            "class": "simple-icons:redux",
+            "name": "Redux Toolkit"
+          },
+          {
+            "class": "devicon:tailwindcss",
+            "name": "Tailwind CSS"
           }
         ]
       },
       {
         "title": "Jigyasa-CSIR Platform",
         "startDate": "2023",
-        "description": "Delivered multiple web applications for CSIR’s Jigyasa initiative — connecting scientists with school students across India.Tech Stack: TypeScript, ES6, REST APIs, Bootstrap, HTML5, CSS3, JSON",
+        "description": "Delivered web applications for CSIR's Jigyasa initiative, focused on accessibility, authentication, and reliable access for a large student-scientist engagement program.",
+        "impact": "Used by 120K-140K users across India.",
+        "highlights": [
+          "Built JWT-authenticated experiences with PWA support and offline access.",
+          "Improved mobile usability and installability for wider reach.",
+          "Delivered with TypeScript, Bootstrap, REST APIs, and JSON-driven flows."
+        ],
         "images": [
           "images/portfolio/jigyasa/p1.jpg",
           "images/portfolio/jigyasa/p2.jpg",
-          "images/portfolio/jigyasa/p2.jpg"
+          "images/portfolio/jigyasa/p3.jpg"
         ],
         "url": "https://jigyasa-csir.in/",
         "technologies": [
-          {
-            "class": "mdi:angular",
-            "name": "Angular"
-          },
           {
             "class": "teenyicons:typescript-outline",
             "name": "TypeScript"
           },
           {
-            "class": "devicon:csharp",
-            "name": "C#"
+            "class": "mdi:progress-download",
+            "name": "PWA"
+          },
+          {
+            "class": "mdi:shield-lock-outline",
+            "name": "JWT Auth"
           }
         ]
       }
@@ -107,56 +216,129 @@
   },
   "skills": {
     "title": "Skills",
-    "icons": [
+    "intro": "A frontend-first toolkit shaped by production UI delivery, API-driven workflows, and performance-conscious implementation.",
+    "specialties": [
+      "Reusable component systems",
+      "Responsive interfaces",
+      "API integration",
+      "Role-based access flows",
+      "Offline-first experiences",
+      "Performance tuning"
+    ],
+    "categories": [
       {
-        "name": "HTML 5",
-        "class": "ri:html5-fill",
-        "level": "95"
+        "title": "Frontend",
+        "items": [
+          {
+            "name": "React.js",
+            "class": "devicon:react",
+            "level": "90"
+          },
+          {
+            "name": "Next.js",
+            "class": "tabler:brand-nextjs",
+            "level": "80"
+          },
+          {
+            "name": "TypeScript",
+            "class": "teenyicons:typescript-solid",
+            "level": "90"
+          },
+          {
+            "name": "JavaScript",
+            "class": "teenyicons:javascript-solid",
+            "level": "85"
+          },
+          {
+            "name": "HTML5",
+            "class": "ri:html5-fill",
+            "level": "95"
+          },
+          {
+            "name": "CSS3",
+            "class": "teenyicons:css3-solid",
+            "level": "95"
+          }
+        ]
       },
       {
-        "name": "CSS 3",
-        "class": "teenyicons:css3-solid",
-        "level": "95"
+        "title": "UI and Styling",
+        "items": [
+          {
+            "name": "Tailwind CSS",
+            "class": "devicon:tailwindcss",
+            "level": "88"
+          },
+          {
+            "name": "Bootstrap",
+            "class": "ri:bootstrap-fill",
+            "level": "88"
+          },
+          {
+            "name": "Sass",
+            "class": "la:sass",
+            "level": "75"
+          },
+          {
+            "name": "Figma",
+            "class": "solar:figma-bold",
+            "level": "72"
+          }
+        ]
       },
       {
-        "name": "TypeScript",
-        "class": "teenyicons:typescript-solid",
-        "level": "90"
+        "title": "Backend Integration and Dev Tools",
+        "items": [
+          {
+            "name": "REST APIs",
+            "class": "mdi:api",
+            "level": "88"
+          },
+          {
+            "name": "Node.js",
+            "class": "devicon:nodejs",
+            "level": "70"
+          },
+          {
+            "name": "Docker",
+            "class": "devicon:docker",
+            "level": "72"
+          },
+          {
+            "name": "MySQL",
+            "class": "fontisto:mysql",
+            "level": "60"
+          }
+        ]
+      }
+    ],
+    "ai_tools_title": "AI Tools and Agents",
+    "ai_tools_intro": "AI tools I use in day-to-day development workflows for prototyping, debugging, code generation, research support, and automation-oriented iteration.",
+    "ai_tools": [
+      {
+        "name": "ChatGPT 5.4",
+        "icon": "simple-icons:openai",
+        "description": "Used for technical problem solving, code assistance, reasoning through implementation options, and structured drafting."
       },
       {
-        "name": "JavaScript",
-        "class": "teenyicons:javascript-solid",
-        "level": "70"
+        "name": "Codex",
+        "icon": "mdi:robot-outline",
+        "description": "Used as an agentic coding partner for implementation support, refactors, debugging, and speeding up development workflows."
       },
       {
-        "name": "Sass",
-        "class": "la:sass",
-        "level": "75"
+        "name": "Gemini",
+        "icon": "simple-icons:googlegemini",
+        "description": "Used for idea exploration, technical comparisons, and support during research-heavy or multi-step development tasks."
       },
       {
-        "name": "Bootstrap",
-        "class": "ri:bootstrap-fill",
-        "level": "85"
+        "name": "Claude",
+        "icon": "simple-icons:anthropic",
+        "description": "Used for long-form reasoning, content refinement, and reviewing implementation approaches."
       },
       {
-        "name": "MySql",
-        "class": "fontisto:mysql",
-        "level": "60"
-      },
-       {
-        "name": "ReactJs",
-        "class": "devicon:react",
-        "level": "70"
-      },
-      {
-        "name": "Docker",
-        "class": "devicon:docker",
-        "level": "70"
-      },
-       {
-        "name": "Tailwind",
-        "class": "devicon:tailwindcss",
-        "level": "70"
+        "name": "Replit",
+        "icon": "simple-icons:replit",
+        "description": "Used for rapid prototyping, quick experiments, and lightweight automation or iterative development setups."
       }
     ]
   },
@@ -165,40 +347,77 @@
     "experiences": [
       {
         "company": "Virtual Labs, IIT Bombay",
-        "title": "Javascript Developer",
-        "years": "Jan/2023 - present",
-        "mainTech": "Typescipt and Node.js",
+        "title": "Frontend Developer / Software Engineer",
+        "years": "Jan 2023 - Present",
+        "mainTech": "React, TypeScript, PWA",
         "mainTechIcon": "mdi:language-typescript",
+        "summary": "Own frontend delivery across public platforms, simulation interfaces, and workflow-heavy applications used in education and research contexts.",
+        "achievements": [
+          "Designed and developed UI for 18+ interactive lab simulations using React and a reusable TypeScript-based framework.",
+          "Built scalable, responsive interfaces adopted across 2M+ simulation interactions.",
+          "Integrated backend APIs for authentication, validation, and operational workflows.",
+          "Implemented JWT-based authentication and role-based access controls.",
+          "Improved performance with reusable components, lazy loading, and cleaner UI architecture.",
+          "Worked in an Agile environment with CI/CD-driven delivery."
+        ],
         "technologies": [
-          "REST API",
-          "RxJS",
-          "JavaScript",
+          "React.js",
+          "Next.js",
+          "TypeScript",
+          "PWA",
+          "JWT Auth",
+          "REST APIs",
+          "Tailwind CSS",
           "Bootstrap",
-          "Typescript",
-          "Tailwind",
-          "Documentation",
-          "UI Design",
-          "API Integration",
-          "SEO"
+          "CI/CD"
         ]
+      }
+    ],
+    "certifications_title": "Certifications and Courses",
+    "certifications": [
+      {
+        "name": "Artificial Intelligence & Machine Learning",
+        "issuer": "IIT Guwahati EICT Bootcamp",
+        "icon": "mdi:brain"
       },
       {
-        "company": "Freelancing",
-        "title": "Full-Stack Developer",
-        "years": "2022 - 2023",
-        "mainTech": "MERN-Stack Development",
-        "mainTechIcon": "mdi:react",
-        "technologies": ["ReactJS", "Bootstrap", "MongoDB", "JavaScript", "Express", "NodeJs"]
+        "name": "Algorithms & Data Structures in Python",
+        "issuer": "Udemy",
+        "icon": "mdi:code-tags"
       },
       {
-        "company": "Elevation Academy",
-        "title": "MERN-Stack Course Completed",
-        "years": "2022",
-        "mainTech": "MERN-Stack",
-        "mainTechIcon": "mdi:react",
-        "technologies": ["ReactJS", "Bootstrap", "MongoDB", "JavaScript", "Express", "NodeJs"]
+        "name": "Design & Verification Using Verilog",
+        "issuer": "Professional Coursework",
+        "icon": "mdi:chip"
       }
     ]
+  },
+  "contact": {
+    "title": "Contact",
+    "intro": "If you are hiring for frontend-focused product work or want to discuss a project, feel free to reach out. The form below opens your mail client with the details prefilled.",
+    "availability": {
+      "title": "Availability",
+      "status_label": "Current Status",
+      "status_value": "Open to full-stack, AI integration, and UI design projects",
+      "location_label": "Location",
+      "location_value": "Bikaner, Rajasthan",
+      "response_label": "Response Style",
+      "response_value": "Best reached by email or LinkedIn",
+      "highlights": [
+        "Interested in frontend engineering and UI-heavy product roles.",
+        "Comfortable with React, Next.js, TypeScript, PWA, and API-driven interfaces.",
+        "Happy to discuss portfolio work, production UI, or collaboration opportunities."
+      ]
+    },
+    "form": {
+      "name_label": "Your Name",
+      "email_label": "Your Email",
+      "message_label": "Project or Role Details",
+      "name_placeholder": "Enter your name",
+      "email_placeholder": "Enter your email",
+      "message_placeholder": "Share a few details about the role, project, or opportunity.",
+      "submit_label": "Draft Email"
+    }
   },
   "copyright": "Copyright"
 }
