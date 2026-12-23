@@ -7,6 +7,7 @@ import { Hero } from "@/components/hero";
 import { Plate } from "@/components/plate";
 import { Skills } from "@/components/skills";
 import { Story } from "@/components/story";
+import { Teach } from "@/components/teach";
 import { projects } from "@/lib/projects";
 import { resumes, site } from "@/lib/site";
 
@@ -56,6 +57,7 @@ export default function Home() {
       </section>
 
       <Bench />
+      <Teach />
       <Ask />
       <Skills />
 

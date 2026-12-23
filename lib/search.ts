@@ -35,6 +35,15 @@ for (const { question, keywords } of index)
 /** Words nobody wrote down get the highest weight, so an unknown topic lowers confidence. */
 const idf = (w: string) => Math.log(1 + index.length / (df.get(w) ?? 0.5));
 
+const heaviest = Math.log(1 + index.length / 0.5);
+
+/** Each word as typed, with the weight the search gives it (0 to 1). Ignored words get 0. */
+export const weigh = (text: string) =>
+  text
+    .split(/\s+/)
+    .filter(Boolean)
+    .map((word) => ({ word, weight: Math.max(0, ...words(word).map(idf)) / heaviest }));
+
 export type Match = { entry: Entry; score: number };
 export type Reply = { sure: "yes" | "maybe" | "no"; matches: Match[] };
 

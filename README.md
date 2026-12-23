@@ -39,4 +39,6 @@ own question.
 - Every drawing is plain canvas code: `lib/story.ts` for the story, `lib/plates.ts` for the projects.
 - `lib/use-canvas.ts` animates only what is on screen. One switch, `<html data-motion>`, stops all movement. It starts
   off for visitors who prefer reduced motion, and the story then becomes a plain list of figures.
+- “Now teach it a line” is a real neural network (`lib/net.ts`), written without a library. Its tests check the learning and
+  the maths behind it.
 - “Ask the page” (`lib/search.ts`) weighs rare words more than common ones and refuses to answer when the match is weak.

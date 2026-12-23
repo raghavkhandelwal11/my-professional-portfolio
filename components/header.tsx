@@ -22,21 +22,31 @@ export function Header() {
   const [dark, setDark] = useState(false);
   const toggle = useRef<HTMLButtonElement>(null);
 
-  // The bar takes the tone of whatever is underneath it.
+  // The bar takes the tone of whatever starts just below it, also right after a jump to a section.
   useEffect(() => {
-    const under = new Set<Element>();
-    const seen = new IntersectionObserver(
-      (entries) => {
-        for (const e of entries) {
-          if (e.isIntersecting) under.add(e.target);
-          else under.delete(e.target);
-        }
-        setDark(under.size > 0);
-      },
-      { rootMargin: "-32px 0px -95% 0px" },
-    );
-    document.querySelectorAll("[data-tone=dark]").forEach((el) => seen.observe(el));
-    return () => seen.disconnect();
+    let seen: IntersectionObserver | undefined;
+    const watch = () => {
+      seen?.disconnect();
+      const edge = (toggle.current?.closest("header")?.offsetHeight ?? 64) + 2;
+      const under = new Set<Element>();
+      seen = new IntersectionObserver(
+        (entries) => {
+          for (const e of entries) {
+            if (e.isIntersecting) under.add(e.target);
+            else under.delete(e.target);
+          }
+          setDark(under.size > 0);
+        },
+        { rootMargin: `-${edge}px 0px ${edge + 2 - window.innerHeight}px 0px` },
+      );
+      document.querySelectorAll("[data-tone=dark]").forEach((el) => seen?.observe(el));
+    };
+    watch();
+    window.addEventListener("resize", watch);
+    return () => {
+      seen?.disconnect();
+      window.removeEventListener("resize", watch);
+    };
   }, [path]);
 
   useEffect(() => {

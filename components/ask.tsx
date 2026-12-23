@@ -1,8 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
-import { ask, YES, type Reply } from "@/lib/search";
+import { Fragment, useState } from "react";
+import { ask, weigh, YES, type Reply } from "@/lib/search";
 import { site } from "@/lib/site";
 
 const SUGGESTIONS = [
@@ -64,7 +64,19 @@ export function Ask() {
 
       <div className="reply">
         <div aria-live="polite">
-          <p className="asked">{asked}</p>
+          <p className="asked" key={asked}>
+            {weigh(asked).map(({ word, weight }, i) => (
+              <Fragment key={i}>
+                {i > 0 && " "}
+                <span
+                  data-weighs={weight > 0 || undefined}
+                  style={{ "--weight": weight, "--i": i } as React.CSSProperties}
+                >
+                  {word}
+                </span>
+              </Fragment>
+            ))}
+          </p>
           {reply.sure === "no" || !best ? (
             <>
               <p className="answer">I don’t have a good answer to that, so I won’t guess. Raghav will know.</p>
@@ -80,7 +92,7 @@ export function Ask() {
         </div>
         {reply.matches.length > 0 && (
           <figure className="scores">
-            <figcaption>How the closest matches scored. Past the dashed line, it’s sure.</figcaption>
+            <figcaption>Rare words weigh more, so they get a thicker underline. Past the dashed line, it’s sure.</figcaption>
             <ol style={{ "--cut": YES } as React.CSSProperties}>
               {reply.matches.map(({ entry, score }) => (
                 <li key={entry.id} data-sure={score >= YES || undefined}>

@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { entries, synonyms } from "../lib/answers.ts";
-import { ask, words } from "../lib/search.ts";
+import { ask, weigh, words } from "../lib/search.ts";
 
 const golden: [string, string][] = [
   ["Who is Raghav?", "who"],
@@ -41,6 +41,12 @@ for (const [question, id] of golden)
 
 for (const question of ["What is his notice period?", "Is he married?", "Best pizza in Mumbai?", "asdf qwerty", "", "???"])
   test(`“${question}” is handed to a person`, () => assert.equal(ask(question).sure, "no"));
+
+test("rare words weigh more, and filler weighs nothing", () => {
+  const w = Object.fromEntries(weigh("Does he know quantum React?").map((x) => [x.word, x.weight]));
+  assert.equal(w["Does"], 0);
+  assert.ok(w["React?"]! > 0 && w["quantum"]! > w["React?"]! && w["quantum"]! <= 1);
+});
 
 test("every entry is found by its own question", () => {
   for (const e of entries) assert.equal(ask(e.q).matches[0]?.entry.id, e.id, e.q);
