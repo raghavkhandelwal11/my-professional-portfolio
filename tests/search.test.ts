@@ -27,6 +27,9 @@ const golden: [string, string][] = [
   ["is he available for hire", "looking"],
   ["has he mentored juniors", "team"],
   ["what databases does he know", "database"],
+  ["What is his expected CTC?", "salary"],
+  ["salary expectations", "salary"],
+  ["how much does he want in LPA", "salary"],
 ];
 
 for (const [question, id] of golden)
@@ -36,7 +39,7 @@ for (const [question, id] of golden)
     assert.notEqual(reply.sure, "no");
   });
 
-for (const question of ["What salary does he expect?", "What is his notice period?", "Is he married?", "Best pizza in Mumbai?", "asdf qwerty", "", "???"])
+for (const question of ["What is his notice period?", "Is he married?", "Best pizza in Mumbai?", "asdf qwerty", "", "???"])
   test(`“${question}” is handed to a person`, () => assert.equal(ask(question).sure, "no"));
 
 test("every entry is found by its own question", () => {

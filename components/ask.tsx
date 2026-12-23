@@ -11,6 +11,7 @@ const SUGGESTIONS = [
   "Does he know RAG?",
   "Can he work on the backend?",
   "What salary does he expect?",
+  "What is his notice period?",
 ];
 
 export function Ask() {
