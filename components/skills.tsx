@@ -36,7 +36,7 @@ export function Skills() {
           </div>
         ))}
         <div className="learning">
-          <h3>Learning now, not claiming yet</h3>
+          <h3>Work in progress</h3>
           <ul>{learning.map((l) => <li key={l}>{l}</li>)}</ul>
         </div>
       </div>

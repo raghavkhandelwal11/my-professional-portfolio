@@ -29,6 +29,7 @@ export const skillGroups: SkillGroup[] = [
       { name: "REST and OpenAPI", used: ["siliconia", "virtual-labs"] },
       { name: "WebSockets and SSE", used: ["tharnet", "siliconia", "strikeplus"] },
       { name: "JWT and role-based access", used: ["virtual-labs", "k-swap", "tharnet"] },
+      { name: "Data structures and algorithms", used: ["support-assistant"] },
     ],
   },
   {
@@ -57,5 +58,5 @@ export const skillGroups: SkillGroup[] = [
   },
 ];
 
-/** Labelled as learning on purpose: none of these is in shipped work yet. */
-export const learning = ["LLM APIs", "Hugging Face Transformers", "Sentence embeddings", "Vector search", "RAG and evaluation", "Data structures and algorithms"];
+/** Shown as “Work in progress” on purpose: none of these is in shipped work yet. */
+export const learning = ["LLM APIs", "Hugging Face Transformers", "Sentence embeddings", "Vector search", "RAG and evaluation"];
