@@ -30,6 +30,10 @@ test("answers link to pages that exist", () => {
   }
 });
 
+test("salary figures stay private", () => {
+  assert.doesNotMatch(JSON.stringify(entries.map((e) => e.a)), /₹|\bLPA\b/i);
+});
+
 test("retired numbers stay retired, and there are no em dashes", () => {
   const text = JSON.stringify([projects, entries, skillGroups]);
   for (const bad of ["8.2M", "40%", "35%", "8.59", "1.2M", "—"]) assert.ok(!text.includes(bad), bad);
