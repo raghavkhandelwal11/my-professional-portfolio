@@ -70,7 +70,7 @@ export default async function CaseStudy({ params }: Props) {
       {p.shots && (
         <div className="wrap shots">
           {p.shots.map((s) => (
-            <figure key={s.src}>
+            <figure key={s.src} data-small={s.width < 1200 || undefined}>
               <Image src={s.src} alt={s.alt} width={s.width} height={s.height} loading="lazy" />
               <figcaption>{s.alt}</figcaption>
             </figure>

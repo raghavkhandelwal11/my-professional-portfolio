@@ -31,9 +31,9 @@ const race: Draw = (c, w, h, t, tone) => {
   for (let i = 0; i < 4950; i++) {
     const a = rand(i);
     const b = rand(i + 5000);
-    const start = Math.pow(a, 1.5) * w * 0.6;
-    const pack = gate - 10 - Math.pow(a, 1.6) * w * 0.26;
-    const pull = clamp(rush * 1.5 - b * 0.5);
+    const start = Math.pow(a, 1.7) * w * 0.6;
+    const pack = gate - 10 + Math.log(1 - a * 0.985) * w * 0.1;
+    const pull = clamp(rush * 1.5 - rand(i + 9000) * 0.5);
     const y0 = b * h;
     const y1 = h / 2 + (b - 0.5) * h * lerp(0.34, 0.96, a);
     c.globalAlpha = fade * 0.62;
@@ -70,13 +70,13 @@ const ridge: Draw = (c, w, h, t, tone) => {
   c.strokeStyle = tone.trace;
   c.fillStyle = tone.ground;
   for (let r = 0; r < rows; r++) {
-    const base = lerp(h * 0.24, h * 0.92, r / (rows - 1));
+    const base = lerp(h * 0.33, h * 0.92, r / (rows - 1));
     const centre = 0.5 + (rand(r + 3) - 0.5) * 0.22;
     c.beginPath();
     for (let k = 0; k <= 130; k++) {
       const x = k / 130;
       const lift = bell(x, centre, 0.17) * (0.35 + Math.abs(rough(x * 0.55, t * 0.35, r)) * 1.5);
-      const y = base - lift * h * 0.17 + rough(x, t * 0.2, r) * 1.2;
+      const y = base - lift * h * 0.15 + rough(x, t * 0.2, r) * 1.2;
       if (k) c.lineTo(lerp(w * 0.08, w * 0.92, x), y);
       else c.moveTo(w * 0.08, y);
     }
@@ -228,7 +228,7 @@ const query: Draw = (c, w, h, t, tone) => {
     const keep = inside > 0.78 ? 1 - own : 1;
     c.globalAlpha = keep;
     c.fillStyle = own > 0.5 ? tone.trace : tone.soft;
-    c.fillRect(x0 + i * step, bottom - height, step * lerp(0.36, 1.04, own), height);
+    c.fillRect(x0 + i * step, bottom - height, step * lerp(0.36, 1, own) + own, height);
   }
   c.globalAlpha = m;
   c.fillStyle = tone.ink;
